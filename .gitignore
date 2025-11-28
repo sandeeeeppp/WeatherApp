@@ -1,0 +1,11 @@
+# --- .gitignore ---
+
+# Ignore the file containing the API Key
+config.js
+
+# Ignore system files (Mac/Windows junk)
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log

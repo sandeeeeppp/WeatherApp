@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    /* Deep gradient background */
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    min-height: 100vh; /* Ensures gradient covers full height */
+}
+
+.card{
+    width: 90%;
+    max-width: 470px;
+    /* Glass Effect */
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(15px); /* This creates the frost effect */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    
+    color: #fff;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+}
+
+.search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search input{
+    border: 0;
+    outline: 0;
+    /* Semi-transparent input */
+    background: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff; 
+    padding: 10px 25px;
+    height: 60px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+}
+/* Placeholder text color fix for glass theme */
+.search input::placeholder { 
+    color: #e0e0e0;
+}
+
+.weather-icon{
+    width: 170px;
+    margin-top: 30px;
+    filter: drop-shadow(0 0 10px rgba(0,0,0,0.2)); /* Adds depth to image */
+}
+
+.weather h1{
+    font-size: 45px;
+    font-weight: 600; /* Made slightly bolder for readability */
+    margin-top: -10px;
+}
+
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 50px;
+}
+
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.col img{
+    width: 40px;
+    margin-right: 10px;
+}
+
+.humidity, .wind{
+    font-size: 28px;
+    margin-top: -6px;
+}
+
+.weather{
+    display: none;
+}
+
+.error{
+    text-align: left;
+    margin-left: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+    display: none;
+    color: #ffbaba; /* Lighter red for visibility on dark glass */
+}
